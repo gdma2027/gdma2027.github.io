@@ -29,9 +29,9 @@ The theme of GDMA 2027 is **Graph Reasoning for Agent**. We invite submissions o
 | Milestone | Date |
 | --- | --- |
 | Paper submission deadline | January 30, 2027, 11:59 p.m. PST |
-| Author notification | To be announced |
+| Author notification | March 1, 2027 |
 | Camera-ready deadline | March 15, 2027, 11:59 p.m. PST |
-| Workshop date | To be announced |
+| Workshop date | May 26, 2027 |
 
 ## Proceedings and Registration
 
