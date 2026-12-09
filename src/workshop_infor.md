@@ -4,7 +4,7 @@ The workshop is expected to attract between <b>30-50 </b>participants.
 
 Proposed duration of the workshop: <b>a half day</b>
 
-## Potential Program Committee Members (in pending)
+## Potential Program Committee Members (Pending Confirmation)
 - <b>Peng Peng</b>, Hunan University, China
 - <b>Guohui Xiao</b>, Southeast University, China
 - <b>Gong Cheng</b>, Nanjing University, China
