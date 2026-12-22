@@ -36,3 +36,4 @@ The theme of GDMA 2027 is **Graph Reasoning for Agent**. We invite submissions o
 ## Proceedings and Registration
 
 Accepted papers will be published in a combined DASFAA 2027 workshop proceedings volume in Springer's Lecture Notes in Computer Science (LNCS) series. Registration for GDMA 2027 will be handled through DASFAA 2027.
+The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
